@@ -25,4 +25,5 @@ replication
 totp
 webauthn
 contributing
+legacy-wiki/index
 ```
